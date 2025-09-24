@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+
+nav {
+    background-color: black;
+    display: flex;
+    color: white;
+    justify-content: space-between;
+    align-items: center;
+    height: 142px;
+}
+
+a {
+    color: white;
+}
+
+.logo {
+    height: auto;
+    max-width: 100%;
+}
+
+ul {
+    font-size: 5rem;
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    padding-right: 520px;
+}
+
+li {
+    font-size: 1.4rem;
+}
